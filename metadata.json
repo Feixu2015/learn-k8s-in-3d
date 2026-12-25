@@ -1,0 +1,6 @@
+{
+  "name": "K8s 概念宇宙",
+  "description": "面向架构师与开发者的 Kubernetes 3D 结构化与爆炸拆解图谱，系统收录 48 个核心概念的“是什么、为什么、怎么样”，并支持任意多个概念之间的直接与间接关系查询。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
